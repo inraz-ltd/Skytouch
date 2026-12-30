@@ -1,0 +1,10 @@
+{
+  "id": "com.skytouch.sample.rangerings.wasm",
+  "name": "Range rings (sample, wasm)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The range rings sample as WebAssembly only.",
+  "keywords": ["range", "rings", "distance", "bearing", "circle", "WebAssembly"],
+  "binaries": { "wasm": "wasm/plugin.wasm" }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.fpf.template",
+  "name": "File flight plan, template (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.1",
+  "apiVersion": 4,
+  "description": "The template of a flight plan filing plugin: the ICAO flight plan from the route, checked and posted to an address of your own.",
+  "keywords": ["flight plan", "filing", "FPL", "ICAO", "template"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

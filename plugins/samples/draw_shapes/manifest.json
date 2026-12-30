@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.draw",
+  "name": "Draw command (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The draw command: symbols with a picture of the package, an area, a climbing track and labelled points, each a named drawing.",
+  "keywords": ["draw", "symbols", "area", "track", "labels"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.commands",
+  "name": "Commands demo (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "A side menu button for each plugin command: draw symbols, message box, dialog box, pick on map, show info, toast, set route.",
+  "keywords": ["commands", "demo", "symbols", "dialog"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

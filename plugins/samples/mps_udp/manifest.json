@@ -1,0 +1,14 @@
+{
+  "id": "com.skytouch.sample.mps.udp",
+  "name": "MPS UDP (sample)",
+  "publisher": "Skytouch",
+  "version": "1.4.0",
+  "apiVersion": 4,
+  "description": "The MPS sample with a UDP link: it receives a route and polygons and draws them, and sends the aircraft's position periodically. The messages: mps_udp_icd.h.",
+  "keywords": ["mission planning", "UDP", "network", "ground station", "route", "polygon", "position"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so"
+  }
+}

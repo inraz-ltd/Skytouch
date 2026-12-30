@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.fpf.australia",
+  "name": "File flight plan: Australia (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.1",
+  "apiVersion": 4,
+  "description": "Files flight plans with Airservices Australia (NAIPS). Needs a NAIPS interface subscription.",
+  "keywords": ["flight plan", "filing", "FPL", "ICAO", "NAIPS", "Airservices", "Australia"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

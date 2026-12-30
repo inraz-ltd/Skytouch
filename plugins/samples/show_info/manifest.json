@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.info",
+  "name": "Show info command (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The showInfo command: the information page of an airport, a waypoint or a navaid by its name.",
+  "keywords": ["information", "airport", "navaid", "waypoint"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

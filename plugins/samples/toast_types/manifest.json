@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.toast",
+  "name": "Toast command (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The toast command: information, warning, error and success notifications; a button that answers its press and its release.",
+  "keywords": ["notification", "warning"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.fpf.canada",
+  "name": "Prepare flight plan: Canada (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.1",
+  "apiVersion": 4,
+  "description": "Prepares and checks flight plans and itineraries for NAV CANADA; the pilot files them (no interface for programs is published).",
+  "keywords": ["flight plan", "filing", "FPL", "ICAO", "NAV CANADA", "itinerary"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

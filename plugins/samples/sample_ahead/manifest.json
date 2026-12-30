@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.ahead",
+  "name": "Line ahead (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "A line ahead of the aircraft on its heading and a ring around it.",
+  "keywords": ["heading line", "track", "ring", "distance"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

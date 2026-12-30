@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.fpf.israel",
+  "name": "Prepare flight plan: Israel (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.1",
+  "apiVersion": 4,
+  "description": "Prepares the email of a domestic flight plan for Flight Information in Israel; the pilot sends it (no interface for programs is published).",
+  "keywords": ["flight plan", "filing", "FPL", "ICAO", "Israel", "email"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  { "command": "draw", "drawing": "zone", "kind": "polygon", "color": "#ff3300", "widthPx": 3, "filled": true, "fillOpacity": 0.3,
+    "points": [ [32.60, 34.70, 2000, "Zone A"], [32.60, 34.85, 2000], [32.45, 34.90, 2000], [32.42, 34.72, 2000] ] },
+  { "command": "draw", "drawing": "outline", "kind": "polygon", "color": "#00e5ff", "widthPx": 2,
+    "points": [ [32.35, 34.60, null], [32.35, 34.78, null], [32.22, 34.70, null] ] },
+  { "command": "draw", "drawing": "track", "kind": "polyline", "color": "#ffd400", "widthPx": 4,
+    "points": [ [32.75, 34.75, 1500], [32.55, 34.65, 1800], [32.30, 34.65, 2500] ] },
+  { "command": "draw", "drawing": "beacons", "kind": "symbol", "image": "vor", "sizePx": 32,
+    "points": [ [32.68, 34.78, null, "Beacon"] ] }
+]

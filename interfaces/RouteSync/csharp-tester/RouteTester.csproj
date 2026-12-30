@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>SkyTouch.Interfaces</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../../Common/csharp/Common.cs" Link="Common.cs" />
+    <!-- the route document: beside the samples in the download, else in SkyTouch's own sources -->
+    <EmbeddedResource Include="../skytouch-route.schema.json" LogicalName="schema" Condition="Exists('../skytouch-route.schema.json')" />
+    <EmbeddedResource Include="../../../../Skytouch/docs/icd/skytouch-route.schema.json" LogicalName="schema" Condition="!Exists('../skytouch-route.schema.json')" />
+  </ItemGroup>
+
+</Project>

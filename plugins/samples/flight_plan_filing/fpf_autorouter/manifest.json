@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.fpf.autorouter",
+  "name": "File flight plan: autorouter (sample)",
+  "publisher": "Skytouch",
+  "version": "1.1.1",
+  "apiVersion": 4,
+  "description": "Checks and files IFR flight plans in Europe through autorouter. Needs an autorouter account with API access.",
+  "keywords": ["flight plan", "filing", "FPL", "ICAO", "IFR", "Europe", "autorouter", "EUROCONTROL"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

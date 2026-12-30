@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.fpf.faa",
+  "name": "File flight plan: FAA (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.1",
+  "apiVersion": 4,
+  "description": "Files VFR and IFR flight plans with the FAA Flight Service (Leidos web services). Needs a vendor id of Leidos.",
+  "keywords": ["flight plan", "filing", "FPL", "ICAO", "FAA", "USA", "Leidos", "1800wxbrief"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

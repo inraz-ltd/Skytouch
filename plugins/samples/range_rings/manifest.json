@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.rangerings",
+  "name": "Range rings (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "Range rings around the aircraft or a tapped place, with a spacing dialog; written from the AI agent guide.",
+  "keywords": ["range", "rings", "distance", "bearing", "circle"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

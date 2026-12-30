@@ -1,0 +1,12 @@
+{
+  "id": "com.skytouch.xplane.procedures.wasm",
+  "name": "X-Plane procedure import (WebAssembly)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "Imports X-Plane procedure files (CIFP folder: SIDs, STARs, approaches): choose as many airport files as you like, each replaces that airport's procedures in SkyTouch. The WebAssembly build alone.",
+  "keywords": ["X-Plane", "CIFP", "procedures", "SID", "STAR", "approach", "IAP", "AIRAC", "import", "Navigraph", "WebAssembly"],
+  "binaries": {
+    "wasm": "wasm/plugin.wasm"
+  }
+}

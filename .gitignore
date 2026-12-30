@@ -1,0 +1,7 @@
+build/
+out/
+bin/
+obj/
+__pycache__/
+.vs/
+*.exe

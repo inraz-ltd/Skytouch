@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.fpf.europe",
+  "name": "File flight plan: Europe (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.1",
+  "apiVersion": 4,
+  "description": "Files IFR flight plans with EUROCONTROL (IFPS) as FF-ICE / FIXM messages. Needs an NM B2B certificate.",
+  "keywords": ["flight plan", "filing", "FPL", "ICAO", "IFR", "Europe", "EUROCONTROL", "IFPS", "FIXM"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

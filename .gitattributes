@@ -1,0 +1,6 @@
+* text=auto
+# cmd.exe does not run scripts with LF line ends, also not from GitHub's "Download ZIP"
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+# recorded receiver data, byte for byte
+*.nmea -text
