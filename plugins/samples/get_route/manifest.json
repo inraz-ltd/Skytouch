@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.getroute",
+  "name": "Get route command (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The getRoute command: the current route in detail from the nav log; its legs drawn with their ETAs and a summary.",
+  "keywords": ["route", "nav log", "ETA", "legs", "fuel"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

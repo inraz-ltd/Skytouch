@@ -1,0 +1,12 @@
+{
+  "id": "com.skytouch.sample.trapezoid.wasm",
+  "name": "Trapezoid at LLHA (WebAssembly sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The trapezoid_llha sample built only as WebAssembly: a fixed green trapezoid around Haifa airport; side menu buttons draw / clear a 3 NM circle.",
+  "keywords": ["area", "Haifa", "LLHA", "circle", "curtain", "WebAssembly"],
+  "binaries": {
+    "wasm": "wasm/plugin.wasm"
+  }
+}

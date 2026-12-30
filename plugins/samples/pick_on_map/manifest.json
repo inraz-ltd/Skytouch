@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.pick",
+  "name": "Pick on map command (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The pickOnMap command: a flag where the pilot taps, labelled with the terrain height; a line between two taps.",
+  "keywords": ["map", "tap", "flag", "distance", "terrain"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

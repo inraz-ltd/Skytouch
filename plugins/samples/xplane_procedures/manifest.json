@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.xplane.procedures",
+  "name": "X-Plane procedure import",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "Imports X-Plane procedure files (CIFP folder: SIDs, STARs, approaches): choose as many airport files as you like, each replaces that airport's procedures in SkyTouch.",
+  "keywords": ["X-Plane", "CIFP", "procedures", "SID", "STAR", "approach", "IAP", "AIRAC", "import", "Navigraph"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

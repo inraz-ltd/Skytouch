@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://skytouch.app/assets/interfaces/skytouch-route.schema.json",
+  "title": "SkyTouch Route Sync ICD, route document version 1",
+  "description": "The route document of https://skytouch.app/external-interfaces#route-document",
+  "type": "object",
+  "required": [
+    "icd",
+    "version",
+    "sender",
+    "waypoints"
+  ],
+  "properties": {
+    "icd": {
+      "const": "skytouch.route"
+    },
+    "version": {
+      "const": 1
+    },
+    "sender": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/title"
+        }
+      }
+    },
+    "name": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/title"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "overwrite": {
+      "enum": [
+        "ask",
+        "automatic",
+        null
+      ],
+      "default": "ask"
+    },
+    "cruiseAltFt": {
+      "$ref": "#/$defs/altitude"
+    },
+    "flightRules": {
+      "enum": [
+        "I",
+        "V",
+        "Y",
+        "Z",
+        null
+      ]
+    },
+    "departureTime": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?Z$"
+    },
+    "departureAlternates": {
+      "$ref": "#/$defs/airports"
+    },
+    "destinationAlternates": {
+      "$ref": "#/$defs/airports"
+    },
+    "waypoints": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 500,
+      "items": {
+        "$ref": "#/$defs/waypoint"
+      }
+    }
+  },
+  "$defs": {
+    "title": {
+      "type": "string",
+      "pattern": "^[^<>&\"'`\\u0000-\\u001f]{1,80}$"
+    },
+    "altitude": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": -1500,
+      "maximum": 60000,
+      "description": "feet MSL"
+    },
+    "airports": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "maxItems": 10,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z0-9]{3,8}$"
+      }
+    },
+    "waypoint": {
+      "type": "object",
+      "required": [
+        "altFt"
+      ],
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[\\p{L}\\p{M}\\p{N} ._/+\\-,()°#]{1,40}$"
+        },
+        "lat": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lng": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -180,
+          "maximum": 180
+        },
+        "altFt": {
+          "$ref": "#/$defs/altitude",
+          "description": "null = the cruise altitude"
+        },
+        "speedKt": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 20,
+          "maximum": 700,
+          "description": "true airspeed on the leg that ends here"
+        },
+        "symbol": {
+          "description": "null / missing: no symbol; \"\": by the kind of point",
+          "anyOf": [
+            {
+              "enum": [
+                "",
+                "airport",
+                "vor",
+                "dme",
+                "ndb",
+                "waypoint",
+                "ifr",
+                "vfr",
+                "user",
+                null
+              ]
+            },
+            {
+              "type": "string",
+              "maxLength": 16000,
+              "pattern": "^data:image/(png|jpeg|svg\\+xml);base64,[A-Za-z0-9+/]+={0,2}$"
+            }
+          ]
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "required": [
+            "lat",
+            "lng"
+          ],
+          "properties": {
+            "lat": {
+              "type": "number"
+            },
+            "lng": {
+              "type": "number"
+            }
+          }
+        }
+      ],
+      "dependentRequired": {
+        "lat": [
+          "lng"
+        ],
+        "lng": [
+          "lat"
+        ]
+      }
+    }
+  }
+}

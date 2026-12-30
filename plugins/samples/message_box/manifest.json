@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.messagebox",
+  "name": "Message box command (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The messageBox command: a box with the plugin's buttons; the answer comes back as a button event.",
+  "keywords": ["message", "question"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

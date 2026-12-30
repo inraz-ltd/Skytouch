@@ -22,12 +22,12 @@ SkyTouch can not know every training area, sensor, dispatch system or idea. This
 | You write in | C or C++ | Any language; samples in Python, C++ and C# |
 | Connected by | One file, installed in SkyTouch | Wi-Fi, a local network, Bluetooth or a serial port |
 | Needs | SkyTouch Enterprise | SkyTouch |
-| Source | **[plugins folder](https://github.com/inraz-ltd/Skytouch/tree/plugins-and-interfaces/plugins)** | **[interfaces folder](https://github.com/inraz-ltd/Skytouch/tree/plugins-and-interfaces/interfaces)** |
+| Source | **[plugins folder](plugins)** | **[interfaces folder](interfaces)** |
 
-Both folders are on the branch [`plugins-and-interfaces`](https://github.com/inraz-ltd/Skytouch/tree/plugins-and-interfaces). To get everything:
+To get everything:
 
 ```
-git clone -b plugins-and-interfaces https://github.com/inraz-ltd/Skytouch.git
+git clone https://github.com/inraz-ltd/Skytouch.git
 ```
 
 Here you find tools to build with, working samples to start from, and testers that tell you what is wrong. The source of SkyTouch itself is not here.
@@ -57,11 +57,11 @@ and draws what it answers. The pilot installs it from one `.skyplugin` file and 
 
 **Start here**
 
-1. Read the [plugin SDK's README](https://github.com/inraz-ltd/Skytouch/blob/plugins-and-interfaces/plugins/README.md). It says what to install and which sample fits your idea.
-2. Not sure which one? Copy [`range_rings`](https://github.com/inraz-ltd/Skytouch/tree/plugins-and-interfaces/plugins/samples/range_rings). It is short and has settings, a drawing, buttons, a map tap and a dialog.
+1. Read the [plugin SDK's README](plugins/README.md). It says what to install and which sample fits your idea.
+2. Not sure which one? Copy [`range_rings`](plugins/samples/range_rings). It is short and has settings, a drawing, buttons, a map tap and a dialog.
 3. Build it, install the `.skyplugin` file in SkyTouch under Settings > Plugins, and turn it on.
 
-**With an AI coding agent:** give it the plugins folder and the [guide for AI agents](https://github.com/inraz-ltd/Skytouch/blob/plugins-and-interfaces/plugins/AI_AGENT_GUIDE.md), and say what the plugin should do.
+**With an AI coding agent:** give it the plugins folder and the [guide for AI agents](plugins/AI_AGENT_GUIDE.md), and say what the plugin should do.
 
 On the website: [what plugins are](https://skytouch.app/plugins), [plugins to download](https://skytouch.app/community),
 [developer guide](https://skytouch.app/plugin-developers), [C API](https://skytouch.app/plugin-api), [setup JSON](https://skytouch.app/plugin-setup-json),
@@ -75,22 +75,22 @@ An interface is a documented way for another program or device to send data to S
 
 | Interface | Over | Use it to |
 |---|---|---|
-| [Route Sync](https://github.com/inraz-ltd/Skytouch/tree/plugins-and-interfaces/interfaces/RouteSync) | HTTP or HTTPS | Send a route from your planning app or dispatch system. It becomes the flight plan; the pilot decides in the settings whether SkyTouch asks first |
-| [GDL90](https://github.com/inraz-ltd/Skytouch/tree/plugins-and-interfaces/interfaces/GDL90) | UDP | Connect an ADS-B receiver or a simulator: position, attitude and traffic. With SkyTouch's own message you also draw areas, lines and symbols on its map |
-| [NMEA 0183](https://github.com/inraz-ltd/Skytouch/tree/plugins-and-interfaces/interfaces/NMEA) | Serial or Bluetooth | Connect a GPS receiver |
+| [Route Sync](interfaces/RouteSync) | HTTP or HTTPS | Send a route from your planning app or dispatch system. It becomes the flight plan; the pilot decides in the settings whether SkyTouch asks first |
+| [GDL90](interfaces/GDL90) | UDP | Connect an ADS-B receiver or a simulator: position, attitude and traffic. With SkyTouch's own message you also draw areas, lines and symbols on its map |
+| [NMEA 0183](interfaces/NMEA) | Serial or Bluetooth | Connect a GPS receiver |
 
 **Each one has a sample and a tester**, the same in Python, C++ and C#:
 
 - the **sample** speaks the protocol to SkyTouch. Read it, or take its code into your own program;
 - the **tester** listens in SkyTouch's place and names every fault it finds, whatever language your program is written in.
 
-**Start here:** the [interfaces README](https://github.com/inraz-ltd/Skytouch/blob/plugins-and-interfaces/interfaces/README.md). The Python ones run at once, with nothing to install.
+**Start here:** the [interfaces README](interfaces/README.md). The Python ones run at once, with nothing to install.
 What each protocol says, byte by byte: [External interfaces](https://skytouch.app/external-interfaces) on the website.
 
 ## Take part
 
-- **Share a plugin:** open a pull request to the branch `plugins-and-interfaces`. What it needs is in
-  [CONTRIBUTING.md](https://github.com/inraz-ltd/Skytouch/blob/plugins-and-interfaces/plugins/CONTRIBUTING.md). After a review it is built from its source and listed on the website.
+- **Share a plugin:** open a pull request. What it needs is in
+  [CONTRIBUTING.md](plugins/CONTRIBUTING.md). After a review it is built from its source and listed on the website.
 - **A question, a problem or an idea:** [open an issue](https://github.com/inraz-ltd/Skytouch/issues).
 - **Share only what you may publish.** Procedure, chart and airspace data is often licensed: leave it out and let the pilot choose the files.
 - **Try it on the ground first.** What a plugin or a connected device shows comes from its author, not from SkyTouch's own aviation data.

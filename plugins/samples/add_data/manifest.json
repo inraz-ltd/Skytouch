@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.adddata",
+  "name": "Add data commands (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "addArea, addPoint, addHolding, remove and removeAll: areas, a NOTAM, an obstacle, an airport, waypoints and a holding around Frankfurt that become SkyTouch's own data while the plugin runs.",
+  "keywords": ["airspace", "NOTAM", "obstacle", "airport", "waypoint", "holding", "restricted area"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

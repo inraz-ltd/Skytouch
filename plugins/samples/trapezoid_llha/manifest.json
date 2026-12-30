@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.trapezoid",
+  "name": "Trapezoid at LLHA (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "A fixed trapezoid around Haifa airport; side menu buttons draw / clear a 3 NM circle.",
+  "keywords": ["area", "Haifa", "LLHA", "circle", "curtain"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.mps",
+  "name": "MPS (sample)",
+  "publisher": "Skytouch",
+  "version": "1.3.0",
+  "apiVersion": 4,
+  "description": "A small mission planning sample: obstacles, danger and prohibited zones (corners tapped on the map) and points (waypoints, VFR points, airports, heliports) added to SkyTouch's data, and a target's track ahead from its place, altitude, heading and Mach.",
+  "keywords": ["mission planning", "target", "danger area", "prohibited zone", "obstacle", "waypoint", "Mach"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}

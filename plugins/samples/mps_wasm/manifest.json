@@ -1,0 +1,12 @@
+{
+  "id": "com.skytouch.sample.mps.wasm",
+  "name": "MPS (WebAssembly sample)",
+  "publisher": "Skytouch",
+  "version": "1.3.0",
+  "apiVersion": 4,
+  "description": "The MPS sample built only as WebAssembly: obstacles, zones and points (waypoints, VFR points, airports, heliports) added to SkyTouch's data, and a target's track ahead.",
+  "keywords": ["mission planning", "target", "danger area", "prohibited zone", "obstacle", "waypoint", "Mach", "WebAssembly"],
+  "binaries": {
+    "wasm": "wasm/plugin.wasm"
+  }
+}

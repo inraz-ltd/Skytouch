@@ -1,0 +1,12 @@
+{
+  "id": "com.skytouch.sample.adddata.wasm",
+  "name": "Add data commands (WebAssembly sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The add_data sample built only as WebAssembly: areas, a NOTAM, points and a holding around Frankfurt added to SkyTouch's data while it runs.",
+  "keywords": ["airspace", "NOTAM", "obstacle", "airport", "waypoint", "holding", "restricted area", "WebAssembly"],
+  "binaries": {
+    "wasm": "wasm/plugin.wasm"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "icd": "skytouch.route",
+  "version": 1,
+  "sender": { "name": "Sample sender" },
+  "name": "Haifa - Ben Gurion",
+  "overwrite": "ask",
+  "cruiseAltFt": 3000,
+  "flightRules": "V",
+  "destinationAlternates": [ "LLHZ" ],
+  "waypoints": [
+    { "name": "LLHA", "altFt": null, "symbol": "" },
+    { "name": "GALIM", "altFt": 2000, "speedKt": 100, "symbol": "" },
+    { "name": "PHOTO 1", "lat": 32.52, "lng": 34.86, "altFt": 2500, "speedKt": 90, "symbol": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiI+PGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTIiIGZpbGw9IiNmZmQ0MDAiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9zdmc+" },
+    { "lat": 32.3, "lng": 34.8, "altFt": 3000 },
+    { "name": "TURN 2", "lat": 32.15, "lng": 34.75, "altFt": null, "symbol": "vfr" },
+    { "name": "LLBG", "altFt": null, "symbol": "" }
+  ]
+}

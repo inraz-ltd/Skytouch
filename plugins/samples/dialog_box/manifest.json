@@ -1,0 +1,15 @@
+{
+  "id": "com.skytouch.sample.dialog",
+  "name": "Dialog box command (sample)",
+  "publisher": "Skytouch",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "description": "The dialogBox command: a dialog of the plugin's HTML; its inputs and buttons come back as events, OK draws a circle around Frankfurt.",
+  "keywords": ["dialog", "form", "circle"],
+  "binaries": {
+    "win-x64": "win-x64/plugin.dll",
+    "android-arm64": "android-arm64/libplugin.so",
+    "android-x64": "android-x64/libplugin.so",
+    "wasm": "wasm/plugin.wasm"
+  }
+}
